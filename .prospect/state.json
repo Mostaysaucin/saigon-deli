@@ -1,0 +1,25 @@
+{
+  "business_name": "Saigon Deli",
+  "city": "Tampa",
+  "address": "3858 W Waters Ave, Tampa 33614",
+  "website_url": null,
+  "industry": "restaurant",
+  "project_dir": "/Users/mo_1/Documents/Sites/saigon-deli",
+  "seller_prefs": {
+    "name": "(update later)",
+    "email": "(update later)",
+    "phone": "(update later)",
+    "default_offer": "$150/mo website management — free website included",
+    "default_price": "$150/mo"
+  },
+  "phase_status": {
+    "business_intel": "pending",
+    "design_research": "pending",
+    "build": "pending",
+    "visual_qa": "pending",
+    "deploy": "pending",
+    "contact_intel": "pending",
+    "outreach_gen": "pending"
+  },
+  "started_at": "2026-02-11T00:00:00.000Z"
+}

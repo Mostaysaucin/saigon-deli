@@ -1,0 +1,349 @@
+{
+  "business_name": "Saigon Deli",
+  "official_name": "Saigon Deli II, LLC",
+  "city": "Tampa, FL",
+  "industry": "restaurant",
+  "cuisine": "Vietnamese",
+
+  "website": {
+    "url": null,
+    "has_website": false,
+    "community_page_url": "https://saigon-deli.res-menu.net/",
+    "community_page_note": "saigon-deli.shop redirects to saigon-deli.res-menu.net, which is a community-maintained third-party page (NOT owned by the business). The footer states: 'This website is community-maintained. Owners, contact us for updates.'",
+    "google_listed_website": "https://saigon-deli.shop/",
+    "platform": "None (no owned website)",
+    "page_count": 0,
+    "pages": [],
+    "performance": null,
+    "hero_text": null,
+    "meta_description": null,
+    "has_ssl": false,
+    "is_mobile_responsive": false
+  },
+
+  "brand": {
+    "primary_color": null,
+    "secondary_color": null,
+    "accent_color": null,
+    "logo_url": null,
+    "logo_alt_text": null,
+    "tagline": "Authentic Vietnamese Delights in Tampa",
+    "founding_year": 2018,
+    "description": "Counter-serve stop for classic Vietnamese meals, from pho to vermicelli, plus packaged eats to go.",
+    "women_owned": true,
+    "veteran_owned": true
+  },
+
+  "contact": {
+    "phone": "(813) 887-3888",
+    "email": null,
+    "address": "3858 W Waters Ave, Tampa, FL 33614",
+    "hours": {
+      "monday": "8:00 AM - 4:00 PM",
+      "tuesday": "8:00 AM - 4:00 PM",
+      "wednesday": "8:00 AM - 4:00 PM",
+      "thursday": "Closed",
+      "friday": "8:00 AM - 4:00 PM",
+      "saturday": "8:00 AM - 4:00 PM",
+      "sunday": "8:00 AM - 4:00 PM"
+    }
+  },
+
+  "locations": [
+    {
+      "name": "Saigon Deli (W Waters Ave)",
+      "address": "3858 W Waters Ave, Tampa, FL 33614",
+      "phone": "(813) 887-3888",
+      "is_primary": true,
+      "notes": "Located in a strip mall plaza with other stores including a Filipino restaurant and Asian grocery store"
+    }
+  ],
+
+  "reviews": {
+    "google_rating": 4.6,
+    "google_review_count": 2058,
+    "yelp_rating": 4.4,
+    "yelp_review_count": 860,
+    "composite_rating": 4.54,
+    "total_reviews": 2918,
+    "google_review_breakdown": {
+      "5_stars": 1631,
+      "4_stars": 247,
+      "3_stars": 78,
+      "2_stars": 31,
+      "1_stars": 71
+    },
+    "popular_review_topics": {
+      "boba": 40,
+      "egg_rolls": 31,
+      "pork_banh_mi": 29,
+      "pork_sandwich": 19
+    },
+    "featured_reviews": [
+      "Prompt service and great authentic viet food. The pho met expectations and the grilled pork banh mi was spectacular. Flavorful.",
+      "I came in with a friend of mine, and they told me about how great this place was. We ordered the beef pho, and it was very amazing, especially on a cold day. Definitely recommend for everyone!",
+      "Upon visiting this restaurant, you will feel as though you have entered Vietnam, where authentic Vietnamese cuisine is served. I regularly dine here several times a month. The vermicelli noodle salad is one of my favorite dishes.",
+      "Best Vietnamese Pho in Tampa bay! If not the best it's top 5 for sure. Ambiance is pretty casual.",
+      "The best Viet food in town! This place is always packed, this speaks for itself! Food comes quick, staff is always friendly! My family has been dining there for many years!",
+      "Absolute best Pho I have ever had. Amazing banh mi's and all for reasonable prices! 10/10 recommend. Staff is so friendly and overall great atmosphere.",
+      "A staple in Tampa, if you're wanting some authentic and affordable Vietnamese food - this is it. Their grilled pork is top tier. The meat is well seasoned and has that delicious grilled taste to it."
+    ]
+  },
+
+  "services_or_menu": {
+    "type": "menu",
+    "price_range": "$10-20 per person",
+    "yelp_price_range": "$$",
+    "categories": [
+      {
+        "name": "Appetizers",
+        "items": [
+          { "name": "2 Piece Fresh Summer Rolls", "price": "$6.00" },
+          { "name": "2 Piece Grilled Pork Summer Rolls", "price": "$6.00" },
+          { "name": "Coconut and Bean Rice Pudding Dessert", "price": "$5.00" },
+          { "name": "Small Wonton Soup", "price": "$8.75" },
+          { "name": "Grilled Pork Side Order", "price": "$8.00" },
+          { "name": "Tofu Summer Roll", "price": "$5.75" },
+          { "name": "White Rice", "price": "$3.00" },
+          { "name": "Just Beef Broth", "price": "$6.50" },
+          { "name": "1 Piece Fried Tofu", "price": "$1.50" },
+          { "name": "Fried Eggrolls", "price": "$4.25" }
+        ]
+      },
+      {
+        "name": "Pho Noodle Soup",
+        "items": [
+          { "name": "Rare Beef Pho", "price": "$13.00" },
+          { "name": "Combo Beef Meatball Tripe Pho", "price": "$14.50" },
+          { "name": "Mixed Vegetable Pho with Beef Broth", "price": "$13.25" },
+          { "name": "Meatball Pho", "price": "$13.25" },
+          { "name": "Chicken Pho", "price": "$13.25" },
+          { "name": "Tofu Pho with Beef Broth", "price": "$13.25" },
+          { "name": "Seafood Pho", "price": "$14.25" },
+          { "name": "Brisket Pho", "price": "$13.50" },
+          { "name": "Grilled Pork Pho", "price": "$13.50" },
+          { "name": "Only Noodles and Broth", "price": "$9.00" }
+        ]
+      },
+      {
+        "name": "Noodle Salad Vermicelli",
+        "items": [
+          { "name": "Grilled Pork on Vermicelli Noodle Salad", "price": "$13.00" },
+          { "name": "Grilled Shrimp on Vermicelli Noodle Salad", "price": "$13.50" },
+          { "name": "Beef Vermicelli Salad", "price": "$13.25" },
+          { "name": "Tofu Vermicelli", "price": "$12.00" },
+          { "name": "Pork, Shrimp, Eggroll Vermicelli", "price": "$14.25" }
+        ]
+      },
+      {
+        "name": "Steamed Rice",
+        "items": [
+          { "name": "Tofu and Vegetables on White Rice", "price": "$14.00" },
+          { "name": "Grilled Pork on Steamed Rice", "price": "$12.50" },
+          { "name": "Vegetable Stir Fried with Beef On Steamed Rice", "price": "$14.00" },
+          { "name": "Vegetable Stir Fry with Chicken on White Rice", "price": "$14.00" },
+          { "name": "Grilled Pork, Shrimp, Shredded Pork Skin on Broken Rice", "price": "$14.00" },
+          { "name": "Grilled Pork and Steamed Rice With 2 Eggs", "price": "$13.00" }
+        ]
+      },
+      {
+        "name": "Fried Rice",
+        "items": [
+          { "name": "Pork Fried Rice", "price": "$14.00" },
+          { "name": "Pork and Seafood Fried Rice", "price": "$14.00" },
+          { "name": "Chicken Fried Rice", "price": "$14.00" },
+          { "name": "Beef Fried Rice", "price": "$14.00" },
+          { "name": "Tofu Fried Rice", "price": "$14.00" },
+          { "name": "Seafood Fried Rice", "price": "$14.00" }
+        ]
+      },
+      {
+        "name": "Soft Noodle Stir Fried Lo Mein",
+        "items": [
+          { "name": "Grilled Pork Noodles Stir Fry", "price": "$14.00" },
+          { "name": "Combo Noodle Stir Fry", "price": "$14.00" },
+          { "name": "Beef Noodle Stir Fry", "price": "$14.00" },
+          { "name": "Chicken Noodle Stir Fry", "price": "$14.00" },
+          { "name": "Tofu Noodle Stir Fry", "price": "$14.00" }
+        ]
+      },
+      {
+        "name": "Regional Soups",
+        "items": [
+          { "name": "Spicy Soup BBH (Bun Bo Hue)", "price": "$14.00" },
+          { "name": "Tapioca Noodle Soup", "price": "$14.00" },
+          { "name": "Pork Broth Soup with Pork N Seafood and Egg Noodles", "price": "$14.00" },
+          { "name": "Pork Broth Soup with Pork N Seafood and Rice Noodles", "price": "$14.00" },
+          { "name": "Wonton Noodle Soup with Pork and Seafood", "price": "$14.00" },
+          { "name": "Chicken Noodle Soup with Pork Broth", "price": "$13.00" }
+        ]
+      },
+      {
+        "name": "Sandwiches (Banh Mi)",
+        "items": [
+          { "name": "Grilled Pork Sandwich", "price": "$6.00" },
+          { "name": "Beef Sandwich", "price": "$6.00" },
+          { "name": "Cold Cut Combo Sandwich", "price": "$6.00" },
+          { "name": "Chicken Sandwich", "price": "$6.00" },
+          { "name": "Tofu Sandwich", "price": "$6.00" },
+          { "name": "Grilled Pork Sandwich with a Fried Egg", "price": "$7.00" }
+        ]
+      },
+      {
+        "name": "Drinks and Boba",
+        "items": [
+          { "name": "Thai Iced Tea with Boba", "price": "$5.75" },
+          { "name": "Vietnamese Iced Coffee with Condensed Milk", "price": "$5.25" },
+          { "name": "Boba Tea Smoothie with Tapioca Pearls", "price": "$6.25" },
+          { "name": "Homemade Lemonade", "price": "$5.00" },
+          { "name": "20 oz. Bottled Sprite", "price": "$3.00" },
+          { "name": "20 oz. Bottled Coke", "price": "$3.00" }
+        ]
+      }
+    ],
+    "popular_items": [
+      "Banh Mi Dac Biet (Special Sandwich)",
+      "Grilled Pork Vermicelli",
+      "Fried Pork Spring Roll",
+      "BBQ Pork",
+      "Rare Beef Pho",
+      "Chocolate Bubble Tea",
+      "Thai Tea",
+      "Special Pho",
+      "Seafood Pho"
+    ],
+    "dietary_options": ["Vegan options available", "Tofu substitutions on most dishes"]
+  },
+
+  "social_media": {
+    "instagram": {
+      "url": "https://www.instagram.com/saigon_deli_tampa/",
+      "handle": "@saigon_deli_tampa",
+      "followers": 751,
+      "following": 17,
+      "posts": 8,
+      "active": false,
+      "last_post_date": "2017-05-18",
+      "content_type": "Food photos only",
+      "notes": "All 8 posts are from a single day in May 2017. Account is completely dormant since then."
+    },
+    "facebook": {
+      "url": null,
+      "followers": null,
+      "active": null,
+      "notes": "No Facebook business page found in searches. May not have one or may be under a different name."
+    },
+    "tiktok": {
+      "has_own_account": false,
+      "featured_by_creators": true,
+      "creator_mentions": [
+        {
+          "creator": "@foodpeopleluv",
+          "description": "One of the most beloved Vietnamese spots in Tampa",
+          "url": "https://www.tiktok.com/@foodpeopleluv/video/7381594296421649710"
+        },
+        {
+          "creator": "@myfoodieescape",
+          "description": "Must visit Vietnamese spot in Tampa Florida. Banh mi was $5.50 each and the Udon was $12 but 10/10 must try!",
+          "url": "https://www.tiktok.com/@myfoodieescape/video/7310939222788164895"
+        }
+      ]
+    }
+  },
+
+  "competitive_intel": {
+    "current_platform": "None (no owned website)",
+    "has_online_ordering": true,
+    "ordering_platforms": ["DoorDash", "Uber Eats", "Postmates", "order.online"],
+    "platform_limitations": [
+      "No owned website at all - relies entirely on third-party platforms",
+      "Google-listed 'website' is a community-maintained page they do not control",
+      "Instagram account dormant since 2017 (8 posts, last 8+ years ago)",
+      "No Facebook business page found",
+      "Zero control over their online brand narrative",
+      "Menu and business info scattered across third-party sites with potential inaccuracies"
+    ],
+    "missing_from_current_presence": [
+      "Official business website",
+      "Online ordering on their own domain (currently 100% dependent on delivery platforms taking 15-30% commission)",
+      "Active social media presence",
+      "Customer review showcase",
+      "Professional food photography",
+      "SEO-optimized content",
+      "Email marketing / contact collection",
+      "Event/catering inquiry form",
+      "Location details with embedded map on own site",
+      "Brand identity and storytelling"
+    ],
+    "strengths": [
+      "Exceptional ratings: 4.6/5 Google (2,058 reviews), 4.4/5 Yelp (860 reviews)",
+      "Strong word-of-mouth and repeat customers",
+      "Featured by TikTok food creators organically",
+      "Recognized as Best Vietnamese Restaurant (Tampa Bay Charity Register 2020-21)",
+      "Women-owned and veteran-owned business",
+      "Affordable pricing ($6 banh mi, $13-14 entrees)",
+      "Loyal customer base spanning years",
+      "Diverse menu with vegan/vegetarian options"
+    ],
+    "competitors_nearby": [
+      { "name": "Viet Kitchen", "rating": 4.6, "reviews": 435 },
+      { "name": "Viet Haus Taste of Saigon", "rating": 4.8, "reviews": 359 },
+      { "name": "Thinh An Kitchen & Tofu", "rating": 4.5, "reviews": 3072 },
+      { "name": "Gao Restaurant", "rating": 4.8, "reviews": 535 },
+      { "name": "Saigon Bay", "rating": 4.6, "reviews": 1054 }
+    ]
+  },
+
+  "additional_intel": {
+    "service_options": ["Dine-in", "Takeout", "Delivery", "Outdoor Seating", "Curbside Pickup"],
+    "amenities": ["Wheelchair accessible entrance", "Wheelchair accessible seating", "Wheelchair accessible toilet", "Wheelchair accessible parking", "Wi-Fi", "Alcohol available"],
+    "payment_methods": ["Credit cards", "Debit cards", "NFC mobile payments"],
+    "peak_hours": "11 AM - 1 PM (busiest at noon, 71% capacity on Wednesdays)",
+    "price_per_person": "$10-20 (reported by 256 Google users)",
+    "local_recognition": "Best Vietnamese Restaurant - Tampa Bay Charity Register 2020-21",
+    "press_coverage": [
+      {
+        "source": "Creative Loafing Tampa Bay",
+        "title": "Restaurant Review: Saigon Deli's incredible banh mi sandwiches",
+        "url": "https://www.cltampa.com/food-drink/restaurant-review-saigon-delis-incredible-banh-mi-sandwiches-12276746/"
+      },
+      {
+        "source": "Tampa Magazine",
+        "title": "Saigon Deli directory listing",
+        "url": "https://tampamagazines.com/directory-restaurants/listing/saigon-deli/"
+      }
+    ],
+    "third_party_profiles": {
+      "yelp": "https://www.yelp.com/biz/saigon-deli-tampa",
+      "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g34678-d4090535-Reviews-Saigon_Deli_II-Tampa_Florida.html",
+      "google_maps": "https://www.google.com/maps/place/Saigon+Deli/@28.0243474,-82.5074887,17z",
+      "doordash": "https://www.doordash.com/store/saigon-deli-tampa-28063181/",
+      "ubereats": "https://www.ubereats.com/store/saigon-deli/-q3ubGMVWz6jOHjZMzUzHw",
+      "bbb": "https://www.bbb.org/us/fl/tampa/profile/restaurants/saigon-deli-ii-llc-0653-90353364",
+      "restaurantji": "https://www.restaurantji.com/fl/tampa/saigon-deli-/"
+    }
+  },
+
+  "scrape_metadata": {
+    "scraped_at": "2026-02-11T22:25:00Z",
+    "sources_used": ["google_maps", "yelp", "community_website", "instagram", "web_search", "tiktok_mentions", "tripadvisor", "bbb"],
+    "data_completeness": 0.88,
+    "cross_validation_conflicts": [
+      {
+        "field": "sunday_hours",
+        "note": "Some older search snippets showed Sunday as closed, but both Google Maps and the community site show Sunday as 8AM-4PM. Using Google Maps as authoritative source."
+      },
+      {
+        "field": "website",
+        "note": "Google Maps lists saigon-deli.shop as official website, but it redirects to a community-maintained page (res-menu.net). Business does NOT own/control this site."
+      }
+    ],
+    "missing_data": [
+      "Official business email address",
+      "Brand colors (no owned website to extract from)",
+      "Logo file (no owned website)",
+      "Facebook page (not found)",
+      "Owner name (not publicly available in searches)"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "app_name": "saigon-deli",
+  "app_type": "web",
+  "tech_stack": {
+    "language": "TypeScript",
+    "framework": "Next.js",
+    "build_tool": "npm",
+    "launch_command": "npm run dev",
+    "ready_signal": "http://localhost:3000"
+  },
+  "brand_kit": {
+    "colors": {
+      "primary": "#1B4D3E",
+      "secondary": "#1A1A1A",
+      "accent": "#D4A853",
+      "background": "#FAFAF5",
+      "text": "#1A1A1A"
+    },
+    "fonts": {
+      "heading": "DM Serif Display",
+      "body": "DM Sans"
+    },
+    "tone": ["warm", "authentic", "Vietnamese"]
+  },
+  "goals": [
+    {
+      "id": "G-001",
+      "description": "Hero section with full-bleed food photography, dark overlay, centered text, dual CTAs, and badges",
+      "acceptance_criteria": "Hero displays headline, subheadline, View Our Menu + Order Now buttons, and Women-Owned/Veteran-Owned/Best Vietnamese badges",
+      "test_scenario": {
+        "steps": ["Navigate to homepage", "Verify hero section visible with background image", "Check headline and subheadline text", "Verify two CTA buttons present", "Check badge elements"],
+        "visual_check": "Full-width hero with dark overlay, white text, gold accents on badges"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-002",
+      "description": "About/Story section with split layout, origin story, and stat cards",
+      "acceptance_criteria": "About section shows Our Story title, origin narrative, and 3 stat cards (4.5 Rating, 2900+ Reviews, Est. 2018)",
+      "test_scenario": {
+        "steps": ["Scroll to About section", "Verify split layout with text and image", "Check stat cards display correct values"],
+        "visual_check": "Off-white background, 60/40 text-image split, stat cards with accent colors"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-003",
+      "description": "Menu section with category tabs and all real items with prices",
+      "acceptance_criteria": "Menu displays 9 categories with ALL real menu items and real prices, category tabs are interactive, popular items have gold badges",
+      "test_scenario": {
+        "steps": ["Scroll to Menu section", "Click through each of 9 category tabs", "Verify item names and prices match spec", "Check Popular badges on specified items"],
+        "visual_check": "Category tabs, 2-column grid on desktop, single column on mobile, gold Popular badges"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-004",
+      "description": "Reviews section with carousel and real review quotes",
+      "acceptance_criteria": "Reviews section shows dark background, composite rating, Google/Yelp breakdowns, and 4 featured review quotes in carousel",
+      "test_scenario": {
+        "steps": ["Scroll to Reviews section", "Verify dark background", "Check rating displays", "Navigate through review carousel"],
+        "visual_check": "Dark #1A1A1A background, star ratings, carousel with review cards"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-005",
+      "description": "Gallery section with masonry grid and hover effects",
+      "acceptance_criteria": "Gallery displays 6-9 food images in masonry grid (3 cols desktop, 2 mobile) with hover zoom effect",
+      "test_scenario": {
+        "steps": ["Scroll to Gallery section", "Verify masonry grid layout", "Hover over images to check zoom effect"],
+        "visual_check": "Masonry grid with Vietnamese food images, subtle zoom on hover"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-006",
+      "description": "Order CTA section with full-width green background and service badges",
+      "acceptance_criteria": "Order CTA shows headline, subheadline, service option badges, Order Online button, and phone number",
+      "test_scenario": {
+        "steps": ["Scroll to Order CTA section", "Verify green background", "Check both CTA options present"],
+        "visual_check": "Full-width #1B4D3E background, white text, prominent CTAs"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-007",
+      "description": "Location section with map and info card showing real address and hours",
+      "acceptance_criteria": "Location shows map placeholder, address 3858 W Waters Ave Tampa FL 33614, phone (813) 887-3888, hours with Thursday CLOSED highlighted",
+      "test_scenario": {
+        "steps": ["Scroll to Location section", "Verify address and phone", "Check hours with Thursday CLOSED distinct"],
+        "visual_check": "Split layout with map left, info card right, Thursday CLOSED highlighted"
+      },
+      "phase": 1,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-008",
+      "description": "Footer with 3-column layout, badges, hours, and social links",
+      "acceptance_criteria": "Footer shows brand name, women/veteran badges, hours summary, Instagram link, copyright 2026",
+      "test_scenario": {
+        "steps": ["Scroll to footer", "Verify 3-column layout", "Check all content elements"],
+        "visual_check": "Dark #0F2E25 background, 3-column layout, proper spacing"
+      },
+      "phase": 2,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-desktop.png"
+    },
+    {
+      "id": "G-009",
+      "description": "Mobile responsive across all viewports",
+      "acceptance_criteria": "All sections render correctly on mobile (375px), tablet (768px), and desktop (1280px+) viewports",
+      "test_scenario": {
+        "steps": ["Resize to 375px width", "Check all sections stack properly", "Resize to 768px", "Check tablet layout", "Resize to 1280px", "Check desktop layout"],
+        "visual_check": "No horizontal overflow, proper stacking, readable text at all sizes"
+      },
+      "phase": 2,
+      "status": "pass",
+      "fail_count": 0,
+      "evidence_screenshot": ".build-it/screenshots/final-mobile.png"
+    },
+    {
+      "id": "G-010",
+      "description": "SEO optimization with meta tags and structured data",
+      "acceptance_criteria": "Page has proper title, description, OG tags, and Restaurant structured data (JSON-LD)",
+      "test_scenario": {
+        "steps": ["Check page source for meta tags", "Verify JSON-LD structured data", "Check OG image tag"],
+        "visual_check": "N/A - source code verification"
+      },
+      "phase": 2,
+      "status": "pass",
+      "fail_count": 0
+    },
+    {
+      "id": "G-011",
+      "description": "CSS consistency across all sections",
+      "acceptance_criteria": "All sections use max-w-6xl containers, section-padding class, CSS variables for colors, consistent typography scale",
+      "test_scenario": {
+        "steps": ["Inspect each section for consistent container widths", "Verify section-padding applied everywhere", "Check no hardcoded hex colors in components"],
+        "visual_check": "Uniform spacing, alignment, and color usage across all sections"
+      },
+      "phase": 2,
+      "status": "pass",
+      "fail_count": 0
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-02-11T00:00:00Z",
+    "last_updated": "2026-02-11T00:00:00Z",
+    "total_iterations": 0
+  }
+}

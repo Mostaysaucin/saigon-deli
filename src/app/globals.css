@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1B4D3E;
+  --primary-light: #2A7A5F;
+  --primary-dark: #0F2E25;
+  --secondary: #1A1A1A;
+  --accent: #D4A853;
+  --background: #FAFAF5;
+  --surface: #FFFFFF;
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B7280;
+  --text-on-primary: #FFFFFF;
+  --text-on-dark: #FAFAF5;
+  --hero-overlay: rgba(26, 26, 26, 0.65);
+  --success: #16A34A;
+  --error: #DC2626;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-dm-sans), sans-serif;
+  color: var(--text-primary);
+  background-color: var(--background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-dm-serif), serif;
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 px-6 sm:px-8 lg:px-12;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

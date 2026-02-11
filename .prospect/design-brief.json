@@ -1,0 +1,314 @@
+{
+  "business_name": "Saigon Deli",
+  "industry": "restaurant",
+  "design_brief_version": "1.0",
+
+  "visual_direction": {
+    "summary": "Warm, authentic, street-food-inspired Vietnamese experience. Dark charcoal backgrounds make vibrant food photography pop with warm amber and golden tones. A deep forest green primary color evokes fresh herbs (basil, cilantro, mint) that define Vietnamese cuisine, while gold accents reference Southeast Asian warmth and tradition. The design conveys 'neighborhood gem discovered by thousands' — casual yet proud, authentic yet polished. Women-owned and veteran-owned badges are trust signals woven into the visual identity, not afterthoughts.",
+    "mood": ["warm", "authentic", "vibrant", "inviting", "proud", "community-rooted"],
+    "inspiration_notes": "Anan Saigon's dark, warm-lit approach elevates Vietnamese food beautifully. Superior Pho's close-up food photography with dark overlays makes pho look irresistible. Tampa competitors (Simply Pho, Pho 813) use light/neutral themes — Saigon Deli should go darker and warmer to stand apart. The forest green primary is unique among all Tampa Vietnamese restaurants (Simply Pho uses teal, Pho 813 uses maroon) and directly references the fresh herbs that are central to Vietnamese cuisine."
+  },
+
+  "color_palette": {
+    "primary": "#1B4D3E",
+    "primary_light": "#2A7A5F",
+    "primary_dark": "#0F2E25",
+    "secondary": "#1A1A1A",
+    "accent": "#D4A853",
+    "background": "#FAFAF5",
+    "surface": "#FFFFFF",
+    "text_primary": "#1A1A1A",
+    "text_secondary": "#6B7280",
+    "text_on_primary": "#FFFFFF",
+    "text_on_dark": "#FAFAF5",
+    "hero_overlay": "rgba(26, 26, 26, 0.65)",
+    "success": "#16A34A",
+    "error": "#DC2626",
+    "css_variables": {
+      "--primary": "#1B4D3E",
+      "--primary-light": "#2A7A5F",
+      "--primary-dark": "#0F2E25",
+      "--secondary": "#1A1A1A",
+      "--accent": "#D4A853",
+      "--background": "#FAFAF5",
+      "--surface": "#FFFFFF",
+      "--text-primary": "#1A1A1A",
+      "--text-secondary": "#6B7280",
+      "--text-on-primary": "#FFFFFF",
+      "--text-on-dark": "#FAFAF5",
+      "--hero-overlay": "rgba(26, 26, 26, 0.65)",
+      "--success": "#16A34A",
+      "--error": "#DC2626"
+    }
+  },
+
+  "typography": {
+    "heading_font": "DM Serif Display",
+    "heading_weight": "400",
+    "heading_style": "normal",
+    "body_font": "DM Sans",
+    "body_weight": "400",
+    "body_size": "16px",
+    "accent_font": null,
+    "notes": "DM Serif Display provides warmth and elegance appropriate for Vietnamese cuisine without being overly formal — it reads as inviting and story-driven. DM Sans pairs perfectly as the body font (same superfamily) for visual harmony. Menu item names use DM Sans at 500 weight for clarity."
+  },
+
+  "sections": [
+    {
+      "id": "hero",
+      "order": 1,
+      "layout": "full-bleed food photography with dark overlay (65% opacity), centered text, dual CTAs",
+      "content": {
+        "headline": "Authentic Vietnamese Delights in Tampa",
+        "subheadline": "Counter-serve favorites from steaming pho to crispy banh mi -- loved by thousands since 2018",
+        "badges": ["Women-Owned", "Veteran-Owned", "Best Vietnamese Restaurant - Tampa Bay 2020-21"],
+        "cta_primary": { "text": "View Our Menu", "link": "#menu" },
+        "cta_secondary": { "text": "Order Now", "link": "#order" }
+      },
+      "visual_notes": "Hero image should be a warm, steaming bowl of pho shot from above at a slight angle, with fresh herbs (basil, bean sprouts, lime) arranged beside it. Dark background/overlay at 65% opacity. Minimum height 75vh. Badges (women-owned, veteran-owned, award) displayed as small elegant pill badges below the headline in gold accent color. Inspired by Superior Pho's food-forward dark hero and Anan Saigon's warm atmospheric approach.",
+      "reference": "Blend of Superior Pho's bold food-forward hero with Anan Saigon's warm, ambient lighting feel"
+    },
+    {
+      "id": "about",
+      "order": 2,
+      "layout": "split layout — text left (60%), image right (40%), off-white background",
+      "content": {
+        "section_title": "Our Story",
+        "headline": "A Taste of Home, Served with Pride",
+        "body": "AI-WRITE: Origin story incorporating women-owned + veteran-owned narrative, founding in 2018, the counter-serve format that puts authentic Vietnamese food first, and the rapid community love (2900+ reviews). Emphasize family recipes, fresh ingredients, and the deli-style approach that offers both dine-in and packaged foods to go.",
+        "highlight_stats": [
+          { "value": "4.5", "label": "Google Rating", "icon": "star" },
+          { "value": "2900+", "label": "Happy Reviews", "icon": "heart" },
+          { "value": "2018", "label": "Est.", "icon": "calendar" }
+        ]
+      },
+      "visual_notes": "Right side image: warm interior shot or food preparation image. Stats displayed as a row of 3 cards with gold accent borders below the text. Background: off-white (#FAFAF5). This section establishes trust — the women-owned + veteran-owned story is a MAJOR differentiator that no Tampa competitor leverages.",
+      "reference": "Story-driven approach inspired by Anan Saigon's chef narrative section"
+    },
+    {
+      "id": "menu",
+      "order": 3,
+      "layout": "full-width section with category tabs, 2-column grid on desktop, single column mobile",
+      "content": {
+        "section_title": "Our Menu",
+        "headline": "From Steaming Pho to Crispy Banh Mi",
+        "categories": ["Appetizers", "Pho Noodle Soup", "Noodle Salad Vermicelli", "Steamed Rice", "Fried Rice", "Soft Noodle Stir Fried Lo Mein", "Regional Soups", "Sandwiches (Banh Mi)", "Drinks and Boba"],
+        "popular_items_highlight": ["Banh Mi Dac Biet", "Grilled Pork Vermicelli", "Rare Beef Pho", "Thai Tea", "Special Pho"],
+        "price_range": "$10-20 per person",
+        "cta": { "text": "Order for Pickup or Delivery", "link": "#order" }
+      },
+      "visual_notes": "Category tabs at top in primary green, active tab has gold underline accent. Popular items get a small gold 'Popular' badge. Each item shows name, description, and price. Background: white surface. NO PDF menu downloads — everything rendered on-page. Menu items use DM Sans 500 weight for names, 400 for descriptions. Consider adding small food icons or photos for popular items.",
+      "reference": "Clean on-page menu like Pho 813's approach, but with better categorization and visual hierarchy"
+    },
+    {
+      "id": "reviews",
+      "order": 4,
+      "layout": "dark background section (#1A1A1A), centered content, horizontal carousel of review cards",
+      "content": {
+        "section_title": "What Tampa Says",
+        "headline": "Loved by 2,900+ Diners",
+        "rating_display": {
+          "google": { "rating": 4.6, "count": 2058 },
+          "yelp": { "rating": 4.4, "count": 860 },
+          "composite": 4.54
+        },
+        "featured_reviews": [
+          "Prompt service and great authentic viet food. The pho met expectations and the grilled pork banh mi was spectacular.",
+          "Upon visiting this restaurant, you will feel as though you have entered Vietnam, where authentic Vietnamese cuisine is served.",
+          "Best Vietnamese Pho in Tampa bay! If not the best it's top 5 for sure.",
+          "A staple in Tampa, if you're wanting some authentic and affordable Vietnamese food - this is it."
+        ],
+        "award_callout": "Best Vietnamese Restaurant - Tampa Bay Charity Register 2020-21"
+      },
+      "visual_notes": "Dark charcoal background (#1A1A1A) with white/cream text for dramatic contrast. Large composite rating (4.5 stars) displayed prominently with Google and Yelp logos. Review cards have subtle dark surface background (#2A2A2A) with gold star accents. Award badge displayed in gold below reviews. This section leverages Saigon Deli's MASSIVE review count — a clear competitive advantage over all Tampa competitors.",
+      "reference": "Dark review section inspired by premium restaurant sites, review count is a powerful trust signal"
+    },
+    {
+      "id": "gallery",
+      "order": 5,
+      "layout": "masonry grid (3 columns desktop, 2 mobile) with lightbox on click",
+      "content": {
+        "section_title": "A Taste of Saigon",
+        "headline": "Fresh, Authentic, Unforgettable"
+      },
+      "visual_notes": "6-9 images showing variety: pho close-ups, banh mi, vermicelli bowls, boba drinks, interior shots, food preparation. Warm color grading consistent with brand. Images should feel authentic and appetizing — no stock photos. Masonry grid with subtle hover zoom effect (scale 1.03). Background: off-white.",
+      "reference": "Masonry approach similar to Pho 813's food gallery but with warmer color treatment"
+    },
+    {
+      "id": "order",
+      "order": 6,
+      "layout": "full-width CTA banner with primary green background, centered text, prominent buttons",
+      "content": {
+        "headline": "Ready to Order?",
+        "subheadline": "Dine-in, takeout, delivery, or curbside pickup — however you want it",
+        "service_options": ["Dine-in", "Takeout", "Delivery", "Outdoor Seating", "Curbside Pickup"],
+        "cta_primary": { "text": "Order Online", "link": "NEEDS_ORDERING_URL" },
+        "cta_secondary": { "text": "Call (813) 887-3888", "link": "tel:8138873888" }
+      },
+      "visual_notes": "Full-width section with primary green (#1B4D3E) background and white text. Service options displayed as small icon badges in a row. Large, high-contrast gold accent CTA button. Phone number prominent as secondary CTA. This is the conversion section — make ordering irresistible.",
+      "reference": "Ordering CTA prominence inspired by Superior Pho's pop-up order approach"
+    },
+    {
+      "id": "location",
+      "order": 7,
+      "layout": "split layout — map left (50%), info card right (50%)",
+      "content": {
+        "section_title": "Visit Us",
+        "headline": "Find Us on Waters Ave",
+        "locations": [
+          {
+            "name": "Saigon Deli",
+            "address": "3858 W Waters Ave, Tampa, FL 33614",
+            "phone": "(813) 887-3888",
+            "hours": {
+              "monday": "8:00 AM - 4:00 PM",
+              "tuesday": "8:00 AM - 4:00 PM",
+              "wednesday": "8:00 AM - 4:00 PM",
+              "thursday": "Closed",
+              "friday": "8:00 AM - 4:00 PM",
+              "saturday": "8:00 AM - 4:00 PM",
+              "sunday": "8:00 AM - 4:00 PM"
+            }
+          }
+        ],
+        "directions_cta": { "text": "Get Directions", "link": "https://maps.google.com/?q=3858+W+Waters+Ave+Tampa+FL+33614" }
+      },
+      "visual_notes": "Left side: embedded Google Map. Right side: white card with address, phone (click-to-call), and hours table. Hours should clearly highlight Thursday as CLOSED in a distinct color. Background: off-white. Subtle green left border on the info card for brand cohesion.",
+      "reference": "Clean location card layout with map integration"
+    },
+    {
+      "id": "footer",
+      "order": 8,
+      "layout": "dark footer (#0F2E25 primary-dark), 3-column grid",
+      "content": {
+        "col_1": {
+          "title": "Saigon Deli",
+          "tagline": "Authentic Vietnamese Delights in Tampa",
+          "badges": ["Women-Owned", "Veteran-Owned"]
+        },
+        "col_2": {
+          "title": "Hours & Location",
+          "address": "3858 W Waters Ave, Tampa, FL 33614",
+          "phone": "(813) 887-3888",
+          "hours_summary": "Mon-Wed, Fri-Sun: 8AM-4PM | Thu: Closed"
+        },
+        "col_3": {
+          "title": "Follow Us",
+          "social_links": {
+            "instagram": "https://instagram.com/saigon_deli_tampa"
+          },
+          "quick_links": ["Menu", "About", "Order Online", "Contact"]
+        },
+        "copyright": "2026 Saigon Deli. All rights reserved."
+      },
+      "visual_notes": "Dark footer using primary-dark (#0F2E25) background for brand cohesion. Gold accent on links and social icons. Women-owned and veteran-owned badges repeated here as small icons. Phone number is click-to-call. Compact, informative, easy to scan."
+    }
+  ],
+
+  "design_references": [
+    {
+      "url": "https://anansaigon.com/",
+      "what_to_borrow": "Warm atmospheric lighting feel, dark hero with elegant text overlay, story-driven narrative approach, awards/accolades display as badges, single-page scroll architecture",
+      "what_to_avoid": "Fine dining pricing complexity and tasting menu focus — Saigon Deli is casual counter-serve. Anan's long press section is too much for a local deli."
+    },
+    {
+      "url": "https://www.superiorpho.com/",
+      "what_to_borrow": "Bold food-forward hero photography with dark overlay, 'Award Winning' messaging prominent above the fold, close-up pho photography style, phone number in navigation",
+      "what_to_avoid": "Pop-up order modal on page load is intrusive. The site feels dated in layout structure. Avoid their sparse content approach."
+    },
+    {
+      "url": "https://pho813.com/",
+      "what_to_borrow": "Clean location cards with phone/address/hours, food gallery section structure, review carousel with star ratings, dual-CTA hero pattern for ordering",
+      "what_to_avoid": "Interior photo hero (food photos are more appetizing). Maroon color scheme feels corporate. Their serif headlines feel too similar to generic templates."
+    }
+  ],
+
+  "differentiation_notes": [
+    "Tampa Vietnamese competitors (Simply Pho, Pho 813, Saigon Bay, Thinh An) all use light/neutral or maroon color schemes — Saigon Deli's deep forest green + gold palette is visually distinctive and references Vietnamese herbs",
+    "NO Tampa Vietnamese competitor highlights women-owned or veteran-owned status — this is a massive trust and pride differentiator that should be woven throughout the site",
+    "Saigon Deli has 2,918 total reviews (4.54 composite) — dramatically more than most competitors. This social proof should be impossible to miss",
+    "The counter-serve deli format (plus packaged eats to go) is unique among Tampa Vietnamese restaurants and should be positioned as a feature, not a limitation",
+    "Simply Pho uses PDF menu downloads (anti-pattern) — Saigon Deli's on-page menu will be a better user experience",
+    "Pho 813 uses interior photos for their hero — Saigon Deli should lead with close-up, appetizing food photography for stronger emotional impact",
+    "Award recognition (Best Vietnamese Restaurant - Tampa Bay Charity Register) should be displayed prominently, similar to how Anan Saigon displays Michelin badges"
+  ],
+
+  "css_consistency_rules": {
+    "container_width": "max-w-6xl",
+    "section_class": "section-padding",
+    "section_padding_y": "py-20",
+    "section_padding_x": "px-6 sm:px-8 lg:px-12",
+    "typography_scale": {
+      "h1": "text-5xl sm:text-6xl",
+      "h2": "text-4xl sm:text-5xl",
+      "h3": "text-2xl sm:text-3xl",
+      "body": "text-base",
+      "body_small": "text-sm"
+    },
+    "color_variables": [
+      "--primary",
+      "--primary-light",
+      "--primary-dark",
+      "--secondary",
+      "--accent",
+      "--background",
+      "--surface",
+      "--text-primary",
+      "--text-secondary",
+      "--text-on-primary",
+      "--text-on-dark",
+      "--hero-overlay",
+      "--success",
+      "--error"
+    ],
+    "enforcement_note": "ALL sections must use these exact Tailwind classes for padding and container width. No exceptions. All colors must reference CSS variables defined in globals.css — no hex values in components. Typography scale must be consistent across all sections."
+  },
+
+  "anti_patterns": [
+    "No stock food photos — use high-quality AI-generated Vietnamese food photography or real photos",
+    "No generic 'Welcome to our restaurant' copy — use Saigon Deli's actual name, story, and personality",
+    "No auto-playing background video on mobile",
+    "No PDF-only menu — all menu items must be rendered on-page with proper HTML",
+    "No tiny text on food images — minimum 16px body text on all overlays",
+    "No cluttered layout — counter-serve simplicity should reflect in the design's clean structure",
+    "No hidden contact information — phone number and address must be accessible within one click from any section",
+    "No light/airy color scheme that blends in with Tampa competitors — maintain the distinctive dark-and-warm aesthetic"
+  ],
+
+  "content_inventory": {
+    "have_data": [
+      "business name",
+      "cuisine type (Vietnamese)",
+      "address (3858 W Waters Ave, Tampa, FL 33614)",
+      "phone ((813) 887-3888)",
+      "hours (Mon-Wed/Fri-Sun 8AM-4PM, Thu closed)",
+      "menu categories (9 categories)",
+      "popular menu items (5 items)",
+      "price range ($10-20)",
+      "Google rating (4.6, 2058 reviews)",
+      "Yelp rating (4.4, 860 reviews)",
+      "4 featured review quotes",
+      "Instagram handle (@saigon_deli_tampa)",
+      "founding year (2018)",
+      "tagline (Authentic Vietnamese Delights in Tampa)",
+      "women-owned status",
+      "veteran-owned status",
+      "award (Best Vietnamese Restaurant - Tampa Bay Charity Register 2020-21)",
+      "service options (dine-in, takeout, delivery, outdoor seating, curbside pickup)"
+    ],
+    "need_to_write": [
+      "hero headline and subheadline (draft provided in brief)",
+      "about/story section copy (women-owned + veteran-owned narrative)",
+      "menu item descriptions (if not available from scraping)",
+      "section transition copy",
+      "meta description and page title",
+      "alt text for all images"
+    ],
+    "need_to_source": [
+      "hero food photography (pho close-up, warm tones)",
+      "gallery images (6-9 images: pho, banh mi, vermicelli, boba, interior, preparation)",
+      "about section image (interior or food preparation shot)",
+      "favicon / site icon"
+    ]
+  }
+}

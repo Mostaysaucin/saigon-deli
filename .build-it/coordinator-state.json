@@ -1,0 +1,59 @@
+{
+  "auto_mode": true,
+  "app_type": "site-builder",
+  "project_dir": "/Users/mo_1/Documents/Sites/saigon-deli",
+  "spec": {
+    "app_name": "saigon-deli",
+    "app_type": "site-builder",
+    "description": "Build a premium Vietnamese restaurant website for Saigon Deli in Tampa, FL.",
+    "tech_stack": {
+      "language": "TypeScript",
+      "framework": "Next.js",
+      "build_tool": "npm",
+      "launch_command": "npm run dev",
+      "ready_signal": "http://localhost:3000"
+    },
+    "design_profile": {
+      "style": "modern-dark",
+      "animation_level": "subtle"
+    },
+    "brand_kit": {
+      "colors": {
+        "primary": "#1B4D3E",
+        "primary_light": "#2A7A5F",
+        "primary_dark": "#0F2E25",
+        "secondary": "#1A1A1A",
+        "accent": "#D4A853",
+        "background": "#FAFAF5",
+        "surface": "#FFFFFF"
+      },
+      "fonts": {
+        "heading": "DM Serif Display",
+        "body": "DM Sans"
+      },
+      "tone": ["warm", "authentic", "street-food-inspired", "Vietnamese"]
+    }
+  },
+  "interview_complete": true,
+  "profile_loaded": true,
+  "profile": "site-builder",
+  "prompt_specificity": {
+    "score": 1.0,
+    "level": "HIGH"
+  },
+  "feature_switches": {
+    "responsive_testing": true,
+    "seo_audit": true,
+    "performance_audit": true,
+    "content_authenticity_check": true,
+    "placeholder_detection": true,
+    "brand_kit_compliance": true,
+    "accessibility_testing": true
+  },
+  "tuning": {
+    "design_quality_multiplier": 2.0,
+    "quality_threshold": 8.0
+  },
+  "total_phases": 2,
+  "current_phase": 0
+}
