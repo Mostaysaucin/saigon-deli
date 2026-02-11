@@ -52,7 +52,9 @@ export default function OrderCTA() {
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:8138873888"
+            href="https://order.online/en/store/SaigonDeli-28063181"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-8 py-4 rounded-lg text-lg font-body font-medium transition-all duration-300 hover:scale-105"
             style={{
               backgroundColor: "var(--accent)",

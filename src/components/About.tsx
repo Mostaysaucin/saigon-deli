@@ -37,8 +37,8 @@ export default function About() {
           <div className="lg:col-span-2 relative">
             <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=800&q=80"
-                alt="Fresh Vietnamese ingredients and herbs at Saigon Deli"
+                src="https://s3-media0.fl.yelpcdn.com/bphoto/4FfzxfiFc6Fdcsdk40bjzw/o.jpg"
+                alt="Saigon Deli Tampa packed with diners - always busy for a good reason"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 40vw"

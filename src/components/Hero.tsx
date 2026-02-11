@@ -64,7 +64,9 @@ export default function Hero() {
             View Our Menu
           </a>
           <a
-            href="tel:8138873888"
+            href="https://order.online/en/store/SaigonDeli-28063181"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-8 py-4 rounded-lg text-lg font-body font-medium border-2 transition-all duration-300 hover:scale-105"
             style={{
               borderColor: "var(--text-on-dark)",

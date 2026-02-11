@@ -2,48 +2,48 @@ import Image from "next/image";
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=600&q=80",
-    alt: "Steaming bowl of traditional Vietnamese pho with fresh herbs",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/hvPSItnd9hlcHBfuXQ8d0Q/o.jpg",
+    alt: "PHO Special at Saigon Deli Tampa - rich beef broth with tender meats",
     aspect: "aspect-[4/5]",
   },
   {
-    src: "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=600&q=80",
-    alt: "Crispy Vietnamese banh mi sandwich with pickled vegetables",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/SY_fhgR7iaVegqo_ClmX9A/o.jpg",
+    alt: "Grilled pork banh mi sandwich at Saigon Deli",
     aspect: "aspect-square",
   },
   {
-    src: "https://images.unsplash.com/photo-1503764654157-72d979d9af2f?w=600&q=80",
-    alt: "Fresh Vietnamese spring rolls with dipping sauce",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/8tw4A2G2Dt1heIX5ablF4g/o.jpg",
+    alt: "Fresh pork spring rolls at Saigon Deli Tampa",
     aspect: "aspect-[4/5]",
   },
   {
-    src: "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80",
-    alt: "Vietnamese vermicelli noodle bowl with grilled pork",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/jHWrLS9rbVGukzfYaqVhRw/o.jpg",
+    alt: "Grilled Pork Vermicelli Noodle Bowl at Saigon Deli Tampa",
     aspect: "aspect-square",
   },
   {
-    src: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80",
-    alt: "Refreshing boba tea with tapioca pearls",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/noKvWJI3Yqq0tu8x8lcdAA/o.jpg",
+    alt: "Coconut bubble tea with tapioca pearls at Saigon Deli",
     aspect: "aspect-[4/5]",
   },
   {
-    src: "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=600&q=80",
-    alt: "Vietnamese broken rice plate with grilled meats",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/le5MV0f1afz6jPfUQ3p7Dw/o.jpg",
+    alt: "Com Suon Dac Biet - special rice plate at Saigon Deli",
     aspect: "aspect-square",
   },
   {
-    src: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80",
-    alt: "Vietnamese iced coffee with condensed milk",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/yBkNLQIXbKQzo3ONl8rQIg/o.jpg",
+    alt: "Vietnamese iced coffee with condensed milk at Saigon Deli",
     aspect: "aspect-[4/5]",
   },
   {
-    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80",
-    alt: "Fresh herbs and bean sprouts Vietnamese condiment plate",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/M9jdhAUHdOmZwo2nLuxpRw/o.jpg",
+    alt: "Bun Bo Hue spicy noodle soup at Saigon Deli Tampa",
     aspect: "aspect-square",
   },
   {
-    src: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80",
-    alt: "Vibrant Vietnamese food spread on a table",
+    src: "https://s3-media0.fl.yelpcdn.com/bphoto/2hbfTxrKVPnqobr5vTBpbQ/o.jpg",
+    alt: "Combo banh mi paired with seafood pho at Saigon Deli",
     aspect: "aspect-[4/5]",
   },
 ];
