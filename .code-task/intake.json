@@ -1,0 +1,41 @@
+{
+  "project_name": "saigon-deli",
+  "framework": "Next.js 14",
+  "language": "TypeScript",
+  "styling": "Tailwind CSS",
+  "app_type": "site-builder",
+  "architecture": {
+    "pattern": "single-page-app",
+    "router": "app-router",
+    "components": [
+      "Navbar", "Hero", "About", "Menu", "Reviews",
+      "Gallery", "OrderCTA", "Location", "Footer"
+    ],
+    "pages": ["src/app/page.tsx"],
+    "layout": "src/app/layout.tsx"
+  },
+  "commands": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": null,
+    "typecheck": "npx tsc --noEmit"
+  },
+  "dependencies": {
+    "runtime": ["next@^14.2.0", "react@^18.3.0", "react-dom@^18.3.0"],
+    "dev": ["typescript@^5.0.0", "tailwindcss@^3.4.0", "eslint@^8.0.0", "eslint-config-next@^14.2.0"]
+  },
+  "env_vars": [],
+  "health_endpoints": [],
+  "deploy_config": {
+    "detected_platform": "vercel",
+    "config_files": [".gitignore mentions .vercel"],
+    "remote_images": ["images.unsplash.com"]
+  },
+  "metadata": {
+    "title": "Saigon Deli | Authentic Vietnamese Delights in Tampa",
+    "description": "Counter-serve favorites from steaming pho to crispy banh mi at Saigon Deli in Tampa, FL."
+  },
+  "intake_timestamp": "2026-02-11T18:00:00Z"
+}

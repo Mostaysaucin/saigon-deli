@@ -174,7 +174,7 @@ export default function Menu() {
               style={{ backgroundColor: "var(--background)" }}
             >
               <div className="flex items-center gap-3">
-                <span className="font-body text-base text-[var(--text-primary)] group-hover:text-[var(--primary)] transition-colors">
+                <span className="font-body text-base font-medium text-[var(--text-primary)] group-hover:text-[var(--primary)] transition-colors">
                   {item.name}
                 </span>
                 {item.popular && (

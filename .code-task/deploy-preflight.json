@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "checks": [
+    {"name": "tests", "status": "skipped", "detail": "No test command configured in package.json"},
+    {"name": "build", "status": "pass", "detail": "next build succeeded - static pages generated (5/5)"},
+    {"name": "typecheck", "status": "pass", "detail": "tsc --noEmit completed with zero errors"},
+    {"name": "env_vars", "status": "pass", "detail": "No environment variables required"},
+    {"name": "secrets_scan", "status": "pass", "detail": "No secrets found in source code"},
+    {"name": "platform_auth", "status": "pass", "detail": "Vercel CLI v50.14.1 authenticated as mostaysaucin"},
+    {"name": "github_auth", "status": "pass", "detail": "gh CLI authenticated as Mostaysaucin"},
+    {"name": "git_state", "status": "warn", "detail": "Modified file: src/components/Menu.tsx + untracked .prospect/ files"}
+  ],
+  "rollback_sha": "ca9ab63797fcc3c5b9b7afcb702abcc83eb99ae2",
+  "env_vars_missing": [],
+  "warnings": ["Uncommitted changes in src/components/Menu.tsx and untracked .prospect/ files"],
+  "blockers": [],
+  "preflight_timestamp": "2026-02-11T18:01:00Z"
+}
