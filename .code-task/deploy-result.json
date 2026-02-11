@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "platform": "vercel",
+  "environment": "production",
+  "deploy_type": "initial",
+  "deploy_url": "https://saigon-deli.vercel.app",
+  "deploy_url_unique": "https://saigon-deli-ni6xij7pj-mostaysaucins-projects.vercel.app",
+  "inspect_url": "https://vercel.com/mostaysaucins-projects/saigon-deli/AhJzBXv48jyG65QKiRZjCWWYZ2ss",
+  "github_repo": "https://github.com/Mostaysaucin/saigon-deli",
+  "deploy_log": "Build Completed in /vercel/output [33s]. Static pages generated (5/5). Compiled successfully. Aliased to saigon-deli.vercel.app",
+  "deploy_timestamp": "2026-02-11T18:02:00Z",
+  "rollback_sha": "ca9ab63797fcc3c5b9b7afcb702abcc83eb99ae2",
+  "rollback_command": "vercel rollback",
+  "error": null
+}

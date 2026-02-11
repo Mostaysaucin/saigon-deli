@@ -1,0 +1,33 @@
+{
+  "healthy": true,
+  "checks": [
+    {
+      "name": "http_response",
+      "status": "pass",
+      "detail": "HTTP 200 OK in 400ms"
+    },
+    {
+      "name": "health_endpoint",
+      "status": "skipped",
+      "detail": "No health endpoint configured (static site)"
+    },
+    {
+      "name": "response_time",
+      "status": "pass",
+      "ttfb_ms": 400,
+      "detail": "TTFB 400ms, total load 430ms — well within 500ms baseline"
+    },
+    {
+      "name": "content_check",
+      "status": "pass",
+      "detail": "Page contains 'Saigon Deli' branding (5 instances), 'Authentic Vietnamese' (3 instances), 114KB HTML content, proper meta tags, JSON-LD schema"
+    },
+    {
+      "name": "ssl",
+      "status": "pass",
+      "detail": "Valid SSL certificate, SSL verify result: 0 (success)"
+    }
+  ],
+  "deploy_url": "https://saigon-deli.vercel.app",
+  "verified_at": "2026-02-11T18:03:00Z"
+}
